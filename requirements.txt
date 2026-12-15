@@ -1,0 +1,5 @@
+streamlit>=1.48
+pandas>=2.0
+requests>=2.31
+openpyxl>=3.1
+anthropic>=2.21
